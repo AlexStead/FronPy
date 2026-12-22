@@ -1,0 +1,7 @@
+# Files for development only: left out of GitHub's release archives (and so of the Zenodo record), which are made with
+# git archive. They stay in the repository.
+AGENTS.md export-ignore
+CLAUDE.md export-ignore
+coordination/ export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore

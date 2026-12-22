@@ -1,0 +1,9 @@
+# What goes into the source distribution besides the package (see also package_data in setup.py)
+include README.md CHANGELOG.md CITATION.cff LICENSE.md
+prune coordination
+prune tests
+prune simulations
+prune notes
+exclude AGENTS.md CLAUDE.md
+global-exclude *.py[cod]
+global-exclude __pycache__

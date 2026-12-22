@@ -1,0 +1,11 @@
+{
+  "source": "Direct fronpy.estimate calls on develop (77633ad), using the specifications in fronpy/replication/stead2024_jpa.py; replication main() was not run.",
+  "dataset": "electricity.csv",
+  "cost": true,
+  "gradient": "numerical",
+  "fit_sequence": true,
+  "loglikelihoods": {
+    "nhn": 66.86490654,
+    "nexp": 67.96088434
+  }
+}

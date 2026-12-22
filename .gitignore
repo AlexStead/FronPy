@@ -1,0 +1,16 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Build output
+build/
+dist/
+*.egg-info/
+
+# Output of the replication code when run from the repository folder
+stead2024_results/
+stead2024_extensions/
+
+# Research material (simulations, notes) is kept in a separate private repository, never here
+simulations/
+notes/
